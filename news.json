@@ -1,5 +1,11 @@
 [
     {
+        "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+        "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+        "description": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+        "time": "刚刚"
+    },
+    {
         "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
         "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
         "description": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
@@ -111,12 +117,6 @@
         "title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
         "link": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
         "description": "ETF Action founding partner Mike Akins and GraniteShares CEO Will Rhind react to Nvidia's  sharp losses and latest comeback.",
-        "time": "刚刚"
-    },
-    {
-        "title": "Semiconductor chips are the new oil. Here's why",
-        "link": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
-        "description": "Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.",
         "time": "刚刚"
     }
 ]
