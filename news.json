@@ -1,5 +1,17 @@
 [
     {
+        "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+        "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+        "description": "The central bank's famous \"dot plot\" faces an uncertain future.",
+        "time": "刚刚"
+    },
+    {
+        "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+        "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+        "description": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+        "time": "刚刚"
+    },
+    {
         "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
         "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
         "description": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
@@ -105,18 +117,6 @@
         "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
         "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
         "description": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
-        "time": "刚刚"
-    },
-    {
-        "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-        "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-        "description": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
-        "time": "刚刚"
-    },
-    {
-        "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-        "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-        "description": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
         "time": "刚刚"
     }
 ]
